@@ -139,13 +139,18 @@ const ReviewsFeed = ({ roomId = null, roomsList = [] }) => {
                   : rev.roomId.title
                 : null;
 
+              const liveAvatar =
+                rev.userId && typeof rev.userId === 'object'
+                  ? rev.userId.avatar || ''
+                  : rev.authorAvatar || '';
+
               return (
                 <article key={rev._id} className="feed-card">
                   <div className="feed-card-header">
                     <div className="feed-avatar-card">
-                      {rev.authorAvatar ? (
+                      {liveAvatar ? (
                         <img
-                          src={rev.authorAvatar}
+                          src={liveAvatar}
                           alt={rev.authorName}
                           className="feed-avatar-img"
                           onError={(e) => {

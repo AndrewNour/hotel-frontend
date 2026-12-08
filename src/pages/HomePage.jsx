@@ -1,6 +1,6 @@
 import React, { useMemo, useState } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
-import { Calendar, Users, ArrowRight, ArrowLeft, Sparkles } from 'lucide-react';
+import { Calendar, Users, ArrowRight, ArrowLeft } from 'lucide-react';
 import { useLanguage } from '../context/LanguageContext';
 import useRoomsLive from '../hooks/useRoomsLive';
 import { SERVICES_DATA } from '../data/servicesData';
@@ -59,7 +59,6 @@ const HomePage = () => {
 
             <div className="hero-content">
               <div className="hero-eyebrow">
-                <Sparkles size={14} />
                 <span>{t('heroEyebrow')}</span>
               </div>
 
