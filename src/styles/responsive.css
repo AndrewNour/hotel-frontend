@@ -1,0 +1,160 @@
+/* =========================================================
+   Full Responsive Design Strategy (4 Breakpoints from Blueprint)
+   1. Desktop: > 1440px (1360px centered container, 3-4 cols)
+   2. Laptop:  1024px - 1440px (3 cols, fixed admin sidebar)
+   3. Tablet:  640px - 1024px (2 cols, 2-row search, 360px chat)
+   4. Mobile:  < 640px (1 col, Hamburger Drawer, full-screen chat)
+========================================================= */
+
+/* Compact Desktop Admin Navbar (<= 1340px) */
+@media (max-width: 1340px) {
+  .admin-nav-badge {
+    display: none;
+  }
+
+  .nav-link {
+    padding: 0.42rem 0.58rem;
+    font-size: 0.79rem;
+  }
+}
+
+/* Laptop & Below (<= 1200px) */
+@media (max-width: 1200px) {
+  .stats-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .admin-layout {
+    grid-template-columns: 235px minmax(0, 1fr);
+  }
+}
+
+/* iPad / Tablet (<= 1024px) */
+@media (max-width: 1024px) {
+  .nav-links {
+    display: none;
+  }
+
+  .mobile-menu-btn {
+    display: inline-flex;
+  }
+
+  .rooms-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .hero-search-bar {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .details-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .footer-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .admin-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .admin-sidebar {
+    position: static;
+    height: auto;
+    flex-direction: row;
+    flex-wrap: wrap;
+    padding: 0.9rem;
+    gap: 0.45rem;
+    border-inline-end: none;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  }
+
+  .admin-sidebar-btn {
+    width: auto;
+    padding: 0.55rem 0.9rem;
+    font-size: 0.82rem;
+  }
+
+  .admin-main {
+    padding: 1.25rem;
+  }
+
+  .chatbot-window {
+    width: 360px;
+  }
+}
+
+/* Mobile (< 640px) */
+@media (max-width: 640px) {
+  .container {
+    padding: 0 0.9rem;
+  }
+
+  .brand-sub {
+    display: none;
+  }
+
+  .brand-name {
+    font-size: 0.98rem;
+  }
+
+  .hero-card {
+    min-height: 430px;
+    padding: 3rem 1rem 4.5rem;
+    border-radius: 20px;
+  }
+
+  .hero-search-bar {
+    grid-template-columns: 1fr;
+    padding: 1rem;
+  }
+
+  .rooms-grid,
+  .feed-grid,
+  .services-grid,
+  .stats-grid,
+  .footer-grid,
+  .form-grid-2 {
+    grid-template-columns: 1fr;
+  }
+
+  .section {
+    padding: 2.25rem 0;
+  }
+
+  .pagination-bar {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  /* Full-screen chatbot on mobile for effortless typing */
+  .chatbot-window {
+    inset: 0;
+    width: 100vw;
+    height: 100dvh;
+    max-height: 100dvh;
+    border-radius: 0;
+    bottom: 0;
+    inset-inline-end: 0;
+    z-index: 1250;
+  }
+
+  .chatbot-fab {
+    bottom: 1rem;
+    inset-inline-end: 1rem;
+    height: 52px;
+    padding: 0 1rem;
+  }
+
+  .nav-book-cta {
+    display: none;
+  }
+}
+
+/* Wide Desktop (> 1440px) */
+@media (min-width: 1440px) {
+  .container {
+    max-width: 1360px;
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "name": "Aurelia Luxury Resort",
+  "short_name": "Aurelia",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0d1b2a",
+  "theme_color": "#c8a253"
+}
